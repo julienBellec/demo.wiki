@@ -1,1 +1,1 @@
-Objectif du WIKI : reprendre les info de chaque projet
+Voir le [README](https://github.com/julienBellec/demo/blob/master/README.md)
